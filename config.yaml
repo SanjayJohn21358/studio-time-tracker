@@ -1,0 +1,28 @@
+# Studio Time Tracker configuration
+# Edit this file to add new people or change rates. Commit and redeploy to apply.
+
+# Total monthly studio rent that needs to be covered.
+rent_total: 2000
+
+# Default hourly rate (USD) used when a person does not have an explicit rate.
+default_hourly_rate: 40
+
+# Mapping of calendar-event abbreviations to people.
+# The abbreviation must match the FIRST whitespace-separated token of the
+# event title (case-insensitive). Add as many entries as needed.
+people:
+  CM:
+    full_name: "Chris McGrew"
+    hourly_rate: 40
+  RG:
+    full_name: "Roan Gibson"
+    hourly_rate: 40
+  JD:
+    full_name: "Jaimeson Durr"
+    hourly_rate: 40
+  SM:
+    full_name: "Scott McDowell"
+    hourly_rate: 40
+  LC:
+    full_name: "Liam Craddock"
+    hourly_rate: 40
